@@ -1,1 +1,1 @@
-Welcome to the mayflower-dining wiki!
+See the sidebar for navigation.
