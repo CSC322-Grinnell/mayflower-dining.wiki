@@ -54,13 +54,17 @@ The user interface of the menu page hides important calendar functionality. All 
 
 ## Tests
 
+The tests are set up with minitest. We may want to consider switching to RSpec or some other testing gem. Some have not changed since they were created and some lack fundamental tests. You can find a detailed analysis of each file and its tests below. All of these files need an update. 
+
 ### Controllers
 * dish
     * 0 tests.
 * dishes
-    * The tests seem to have good coverage, but not correct. These tests don't check whether the correct item was deleted or created, they just check the count. Also, the dish update does not check to see whether the dish was actually updated. It just assumes it was redirected to the `dish_url` 🤦. Also, `destroy dish` fails to build. Apparently the redirection after this test fails.
+    * The tests seem to have good coverage, but not correct. These tests don't check whether the correct item was deleted or created, they just check the count. Also, the dish update does not check to see whether the dish was actually updated. It just assumes it was redirected to the `dish_url` 🤦.
+    * `destroy dish` fails to build. Apparently the redirection after this test fails.
 * ingredients
-    * Similar to above. Good coverage, wrong tests. `destroy ingredient` and `update ingredient` fail to build. Apparently the redirection after these test fail.
+    * Similar to above. Good coverage, wrong tests. 
+    * `destroy ingredient` and `update ingredient` fail to build. Apparently the redirection after these test fail.
 * menu
     * 0 tests.
 * pages
@@ -68,8 +72,21 @@ The user interface of the menu page hides important calendar functionality. All 
 * permanent_edit
     * 0 tests.
 * prep
-    * There is one test here. It visits a url. This test fails because of an undefined local variable 😐. Besides the typo, this test needs to be more rigorous.
+    * There is one test here. It visits a url. This test fails because of an undefined local variable 😐.   
+    * Need more rigorous testing.
 ### Fixtures
 These are the sample data for the tests. Need to have one yml file per model. If we change the models, these need to be changed. Also, we may need to add more examples for more rigorous testing. [Read here for more info.](https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html)
 ### Models
+Since we may scrap the db, these test may get scrapped as well. 
+* dish
+* ingredients
+* menu
+* temporary_menu
+* user
 ### System
+System tests allow you to test user interactions with your application, running tests in either a real or a headless browser. System tests use Capybara under the hood. The project needs more of these tests.
+* dishes
+    * Has a number of tests, but they lack coverage (need to test against invalid input).
+* ingredients
+    * Has a number of tests, but they lack coverage (need to test against invalid input).
+
