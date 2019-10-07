@@ -16,7 +16,7 @@ Git Workflow:
 * Working on a ticket
     * make regular commits and pushes on the branch `branch-name`
 * Ticket ready for review
-    * squash all changes (`git rebase -i head~NUM_COMMITS`) into a single commit with a meaningful commit message
+    * squash all changes (`git rebase -i head~NUM_COMMITS`) where NUM_COMMITS is the number of commits you have made on your branch into a single commit with a meaningful commit message
     * `git push --force branch-name` force push to YOUR BRANCH and NOT MASTER
     * Open a pull request to master
     * While you and your reviewer discuss changes, make and push as many commits as necessary
