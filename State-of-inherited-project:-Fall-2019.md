@@ -55,6 +55,21 @@ The user interface of the menu page hides important calendar functionality. All 
 ## Tests
 
 ### Controllers
+* dish
+    * 0 tests.
+* dishes
+    * The tests seem to have good coverage, but not correct. These tests don't check whether the correct item was deleted or created, they just check the count. Also, the dish update does not check to see whether the dish was actually updated. It just assumes it was redirected to the `dish_url` 🤦. Also, `destroy dish` fails to build. Apparently the redirection after this test fails.
+* ingredients
+    * Similar to above. Good coverage, wrong tests. `destroy ingredient` and `update ingredient` fail to build. Apparently the redirection after these test fail.
+* menu
+    * 0 tests.
+* pages
+    * Missing `add_item` test.
+* permanent_edit
+    * 0 tests.
+* prep
+    * There is one test here. It visits a url. This test fails because of an undefined local variable 😐. Besides the typo, this test needs to be more rigorous.
 ### Fixtures
+These are the sample data for the tests. Need to have one yml file per model. If we change the models, these need to be changed. Also, we may need to add more examples for more rigorous testing. [Read here for more info.](https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html)
 ### Models
 ### System
