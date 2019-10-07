@@ -31,3 +31,11 @@ Git Workflow:
     * `git rebase your-branch`
     * `git push master` NOT a force push
 
+
+Pouya's Comments:
+
+1. In 'Ticket ready for review', is the NUM_COMMITS a place holder for the number of commits I have made? So, say for example I made 5 commits, would the command be `git rebase -i head~5` ? I'm assuming this automatically prompts a commit message.
+
+Answer:
+
+Yes, this is correct. The command will give you an editor allowing you to squash, which will launch another editor that will allow you to edit the commit message.
