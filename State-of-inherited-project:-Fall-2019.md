@@ -90,3 +90,16 @@ System tests allow you to test user interactions with your application, running 
 * ingredients
     * Has a number of tests, but they lack coverage (need to test against invalid input).
 
+
+Pouya's Comments:
+
+1. Could you categorize the issues you faced in the click through tests (the routes section)? That would make us know what issue we should target to fix a certain page. Also, maybe add these issues to the backlog?
+
+2. Also, do you think we should refer to each other with our github user names rather than names in the wiki? Would make it more readable to outside readers who don't know our names. Just an idea.
+
+
+Answers:
+
+1. What do you mean categorize the issues? Yes, I will use this to create backlog tickets in future sprints.
+
+2. There is no automatic tagging feature in the Wiki so probably not helpful.
