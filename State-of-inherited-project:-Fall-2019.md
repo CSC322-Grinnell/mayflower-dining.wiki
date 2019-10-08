@@ -91,6 +91,8 @@ System tests allow you to test user interactions with your application, running 
     * Has a number of tests, but they lack coverage (need to test against invalid input).
 
 
+_____REVIEW SECTION_____
+
 Pouya's Comments:
 
 1. Could you categorize the issues you faced in the click through tests (the routes section)? That would make us know what issue we should target to fix a certain page. Also, maybe add these issues to the backlog?
@@ -103,3 +105,8 @@ Answers:
 1. What do you mean categorize the issues? Yes, I will use this to create backlog tickets in future sprints.
 
 2. There is no automatic tagging feature in the Wiki so probably not helpful.
+
+
+Philip's Comments (Testing):
+
+"The tests seem to have good coverage, but not correct." Wrong tests are more dangerous than no tests, good to know about this, and it seems like the database rework is going to require a rework of most of the tests as well.
