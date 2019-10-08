@@ -104,9 +104,15 @@ Answers:
 
 1. What do you mean categorize the issues? Yes, I will use this to create backlog tickets in future sprints.
 
+PM: Categorize as in bundle them into tickets. For instance, all of the login stuff should become its own tickets. links and buttons not working would be related to bugs in views, etc. 
+
 2. There is no automatic tagging feature in the Wiki so probably not helpful.
+
+PM: I don't see how auto tagging is related. I'm just saying let's use usernames instead of first names. This way, if someone wants to see who we are talking about when we say xyz, they don't have to know the first name of the account holder.
 
 
 Philip's Comments (Testing):
 
 "The tests seem to have good coverage, but not correct." Wrong tests are more dangerous than no tests, good to know about this, and it seems like the database rework is going to require a rework of most of the tests as well.
+
+PM: Is that all?
