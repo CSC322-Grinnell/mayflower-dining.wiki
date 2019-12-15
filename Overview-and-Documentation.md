@@ -29,33 +29,7 @@ Over the course of the semester, we have been able to make much progress towards
 
 ### Implementation Details
 
-The codebase for the Mayflower Dining application is written using Ruby on Rails and the Model View Controller design pattern.
-
-### The Code
-
-**Database**
-
-(information)
-
-**Routes**
-
-**Authentication/Role-Based Access**
-
-Authentication and role-based access was not implemented this semester.
-
-**Tests**
-
-Due to significant changes in the code, the tests that we inherited have become obsolete. Testing has been reimplemented for…
-
-Has Garrett been able to update the testing to be relevant to the current state of the code base?
-
-**Controllers**
-
-(information)
-
-**Models**
-
-(information)
+The codebase for the Mayflower Dining application is written using Ruby on Rails and the Model View Controller design pattern. For more information on the implementation, please refer to the READEME in the root directory.
 
 ### Difficulties Encountered
 
@@ -63,9 +37,11 @@ Has Garrett been able to update the testing to be relevant to the current state 
 
 ## Future Work
 
+Refer to the READEME.
+
 ### Authentication/Role-Based Access
 
-Future work should include authentication to create Admin accounts with the ability to perform CrUD operations and to give more detailed views to the cooks. One of the goals
+Future work should include authentication to create Admin accounts with the ability to perform CRUD operations and to give more detailed views to the cooks. One of the goals
 
 ### Integration into Mayflower&#39;s website
 
