@@ -37,12 +37,6 @@ The codebase for the Mayflower Dining application is written using Ruby on Rails
 
 ## Future Work
 
-Refer to the READEME.
-
-### Authentication/Role-Based Access
-
-Future work should include authentication to create Admin accounts with the ability to perform CRUD operations and to give more detailed views to the cooks. One of the goals
-
 * Special Menus (Christmas, Thanksgiving, 4th of July, etc.)
 
 * Recipe ToDo List
