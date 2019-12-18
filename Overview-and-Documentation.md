@@ -31,6 +31,12 @@ Over the course of the semester, we have been able to make much progress towards
 
 The codebase for the Mayflower Dining application is written using Ruby on Rails and the Model View Controller design pattern. For more information on the implementation, please refer to the READEME in the root directory.
 
+## Project Workflow
+
+We have weekly Tuesday team meetings throughout the semester where we do stand-up meeting reflecting on what we have done the previous week / sprint and planning for the next week / sprint. Occasionally during our team meetings, we also do team building through various fun activities, which really help us bound as a team. Food is also used as an incentive so that people will come to meeting on time, which works like a charm.
+
+Individually, we heavily rely on the standard branching and merging methodology through Github. On top of that, we also find project dashboard, code review and wiki pages on Github to be very useful as well.
+
 ## Future Work
 
 * Special Menus (Christmas, Thanksgiving, 4th of July, etc.)
