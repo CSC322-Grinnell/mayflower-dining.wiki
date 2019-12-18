@@ -25,7 +25,21 @@ Please see the Wiki page on GitHub for more information.
 
 ## State at the End of Semester
 
-Over the course of the semester, we have been able to make much progress towards the project goals outlined by Scott in the beginning of the semester. Our final product includes a redesign of the
+Over the course of the semester, we have been able to make much progress towards the project goals outlined by Scott in the beginning of the semester.
+Below, please find the outline of the structure of the overall project. 
+
+# Backend 
+
+The backend is divided into 3 main pieces: dishes, menu, and ingredients. 
+Each piece has corresponding routes (see, config/routes.rb), controller, and model.
+
+* Ingredients is responsible for keeping track of ingredients in the database. One can invoke model's functions 
+on them through calling exposed endpoints in routes. 
+* Dishes is responsible for keeping track of the dishes. It has several sub-domains. Dishes model simply keeps track of the dishes in the database. Each Dish contains multiple Recipes, which contain an Ingredient and info about what to do with it. Dish_Menu model records what dishes are in which day's menu, which allows to create temporary records of dishes, or temporarily remove them from the schedule.
+* Menu is responsible for storing the Menu info, fetching it, and simply send that info to the frontend. 
+
+# Frontend 
+The front-end is one file menu.html. It is the page with menu that users can navigate. Logged in users can also add/remove dishes from that page, which is better user experience. We suggest expand on that functionality by hooking up already existing API endpoints to allow users to manage recipies and ignredients from that page as well.
 
 ### Implementation Details
 
