@@ -31,10 +31,6 @@ Over the course of the semester, we have been able to make much progress towards
 
 The codebase for the Mayflower Dining application is written using Ruby on Rails and the Model View Controller design pattern. For more information on the implementation, please refer to the READEME in the root directory.
 
-### Difficulties Encountered
-
-(not a necessary section, but one where people can share what they encountered that would be helpful knowledge for future students)
-
 ## Future Work
 
 * Special Menus (Christmas, Thanksgiving, 4th of July, etc.)
