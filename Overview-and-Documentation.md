@@ -43,6 +43,6 @@ The codebase for the Mayflower Dining application is written using Ruby on Rails
 
 * UI for Interacting w/:
 
-* Ingredients Table
+    * Ingredients Table
 
-* Dishes Table
+    * Dishes Table
