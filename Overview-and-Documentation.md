@@ -43,14 +43,16 @@ Refer to the READEME.
 
 Future work should include authentication to create Admin accounts with the ability to perform CRUD operations and to give more detailed views to the cooks. One of the goals
 
-### Integration into Mayflower&#39;s website
+* Special Menus (Christmas, Thanksgiving, 4th of July, etc.)
 
-### Chef View
+* Recipe ToDo List
 
-### Final Touches on the Front End
+* Connecting ToDo List to Ingredient Inventory
 
+* Improve Front end
 
+* UI for Interacting w/:
 
-Comments:
+* Ingredients Table
 
-I used the introduction from &quot;Inherited State&quot; from the Wiki because I thought is was succinct and very well put. I did not think that this was a very critical section for students next semester taking over our code since we changed much of last semesters code. Is there anything in particular about last semester&#39;s code that you think should be added in?
+* Dishes Table
