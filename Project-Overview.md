@@ -23,23 +23,10 @@ While the previous group implemented a number of features and made significant p
 
 Please see the Wiki page on GitHub for more information.
 
-## State at the End of Semester
+## State at the End of Fall 2019
 
-Over the course of the semester, we have been able to make much progress towards the project goals outlined by Scott in the beginning of the semester.
-Below, please find the outline of the structure of the overall project. 
+Good looking (though programatically messy) UI designed to look like the Mayflower website. Daily menu displayed on the home page, days navigable by a JS calendar widget. Basic user authentication.
 
-# Backend 
-
-The backend is divided into 3 main pieces: dishes, menu, and ingredients. 
-Each piece has corresponding routes (see, config/routes.rb), controller, and model.
-
-* Ingredients is responsible for keeping track of ingredients in the database. One can invoke model's functions 
-on them through calling exposed endpoints in routes. 
-* Dishes is responsible for keeping track of the dishes. It has several sub-domains. Dishes model simply keeps track of the dishes in the database. Each Dish contains multiple Recipes, which contain an Ingredient and info about what to do with it. Dish_Menu model records what dishes are in which day's menu, which allows to create temporary records of dishes, or temporarily remove them from the schedule.
-* Menu is responsible for storing the Menu info, fetching it, and simply send that info to the frontend. 
-
-# Frontend 
-The front-end is one file menu.html. It is the page with menu that users can navigate. Logged in users can also add/remove dishes from that page, which is better user experience. We suggest expand on that functionality by hooking up already existing API endpoints to allow users to manage recipies and ignredients from that page as well.
 
 ### Implementation Details
 
@@ -47,7 +34,7 @@ The codebase for the Mayflower Dining application is written using Ruby on Rails
 
 ## Project Workflow
 
-We have weekly Tuesday team meetings throughout the semester where we do stand-up meeting reflecting on what we have done the previous week / sprint and planning for the next week / sprint. Occasionally during our team meetings, we also do team building through various fun activities, which really help us bound as a team. Food is also used as an incentive so that people will come to meeting on time, which works like a charm.
+We have weekly Tuesday team meetings throughout the semester where we do stand-up meeting reflecting on what we have done the previous week / sprint and planning for the next week / sprint. Occasionally during our team meetings, we also do team building through various fun activities, which really help us bond as a team. Food is also used as an incentive so that people will come to meeting on time, which works like a charm.
 
 Individually, we heavily rely on the standard branching and merging methodology through Github. On top of that, we also find project dashboard, code review and wiki pages on Github to be very useful as well.
 
@@ -55,14 +42,16 @@ Individually, we heavily rely on the standard branching and merging methodology 
 
 * Special Menus (Christmas, Thanksgiving, 4th of July, etc.)
 
-* Recipe ToDo List
+* Recipe ToDo List [possibly deprecated; recipe and ingredients models were trashed in 2020 since they didn't work. Would have to ask Scott if having a recipe for each dish is still a priority for app MVP]
 
 * Connecting ToDo List to Ingredient Inventory
 
 * Improve Front end
 
+* Completed production sheet
+
 * UI for Interacting w/:
 
-    * Ingredients Table
-
     * Dishes Table
+
+    * DishesMenu table
