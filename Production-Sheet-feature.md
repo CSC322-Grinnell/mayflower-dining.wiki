@@ -1,4 +1,4 @@
-![production sheet](https://imgur.com/58b6037)
+![production sheet](https://i.imgur.com/58b6037.jpg)
 
 The production sheet is used in the kitchen by Mayflower staff. It shows what dishes are to be cooked on any given day, and some attributes associated with each dish (portion size etc.). I will now explain each of the fields so as to avoid any confusion.
 
