@@ -6,9 +6,9 @@
 
 * UI for CRUD interactions w/:
 
-* * Dishes Table 
+ * Dishes Table 
 
-* * DishesMenu table
+ * DishesMenu table
 
 
 ***
