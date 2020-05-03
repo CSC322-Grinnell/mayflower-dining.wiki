@@ -2,7 +2,7 @@
 
 * Improve Front end flexibility
 
-* Completed production sheet (be able to write new values the dining hall columns, and add more columns for the missing information)
+* Completed production sheet (be able to write new values the dining hall columns, and add more columns for the missing information) -> [info](https://github.com/CSC322-Grinnell/mayflower-dining/wiki/Production-Sheet-feature)
 
 * UI for CRUD interactions w/:
 
